@@ -1,0 +1,10 @@
+/.venv*/
+**/__pycache__/
+*.py[cod]
+/debug/
+/.idea/
+/.pytest_cache/
+
+# Local-only backup locations and raw live-response metadata
+/reports/cleanup_backup.json
+/reports/validation.json

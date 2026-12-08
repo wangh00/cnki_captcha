@@ -1,0 +1,18 @@
+{
+  "new_challenges": 100,
+  "successes": 100,
+  "failures": 0,
+  "single_attempt_success_rate": 1.0,
+  "wilson_95_percent": [
+    0.9630065017930143,
+    1.0
+  ],
+  "unique_images": 100,
+  "no_retry_or_abstention": true,
+  "median_recognition_seconds": 0.10234825004590675,
+  "baseline": {
+    "samples": 100,
+    "successes": 81
+  },
+  "note": "Historical benchmark before packaging cleanup; migration parity is recorded separately."
+}

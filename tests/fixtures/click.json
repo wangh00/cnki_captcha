@@ -1,0 +1,22 @@
+{
+  "words": [
+    "两",
+    "站",
+    "背"
+  ],
+  "points": [
+    {
+      "x": 59,
+      "y": 84
+    },
+    {
+      "x": 108,
+      "y": 117
+    },
+    {
+      "x": 236,
+      "y": 104
+    }
+  ],
+  "source_in_archive": "cnki_word_captcha/evaluation/optimization_20261208/online_palette_30/0001/original.png"
+}

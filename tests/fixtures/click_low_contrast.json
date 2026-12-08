@@ -1,0 +1,22 @@
+{
+  "words": [
+    "家",
+    "里",
+    "完"
+  ],
+  "points": [
+    {
+      "x": 110,
+      "y": 70
+    },
+    {
+      "x": 159,
+      "y": 114
+    },
+    {
+      "x": 220,
+      "y": 98
+    }
+  ],
+  "source_in_archive": "cnki_word_captcha/evaluation/simli_100_20261208/0027/original.png"
+}

@@ -1,0 +1,47 @@
+{
+  "unit_tests": {
+    "count": 22,
+    "passed": 22
+  },
+  "migration": {
+    "samples": 200,
+    "exact_point_matches": 200,
+    "model_sha256": "33b5cd351ee94e73a6bf8fa18c415ed8b819b3ffd342e267c30d8ad8334e34e8",
+    "model_count": 1,
+    "eliminated_dependencies": [
+      "ddddocr",
+      "AntiCAP",
+      "torch",
+      "torchvision",
+      "parsel"
+    ]
+  },
+  "live": {
+    "auto_click": {
+      "success": true,
+      "captcha_type": "clickWord",
+      "solver": "palette_ocr",
+      "attempts": 1
+    },
+    "update_link": {
+      "success": true,
+      "last_type": "clickWord"
+    },
+    "initial_edge_only_slide": {
+      "success": false,
+      "resolution": "Use alpha-masked texture matching for transparent fragments with distractor gaps."
+    },
+    "forced_slide": {
+      "success": true,
+      "captcha_type": "blockPuzzle",
+      "solver": "alpha_masked_template",
+      "attempts": 1
+    },
+    "cli_outside_cwd": {
+      "success": true,
+      "captcha_type": "clickWord",
+      "solver": "palette_ocr"
+    }
+  },
+  "note": "Sanitized verification summary; live URLs, CAPTCHA IDs, tokens and local paths are intentionally omitted. Live entries are smoke tests, not a success-rate benchmark."
+}
